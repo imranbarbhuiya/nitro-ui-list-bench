@@ -1,0 +1,8 @@
+builds/
+evidence/
+meta/*-env.json
+node_modules/
+.DS_Store
+*.mp4
+*.mov
+*.ktrace

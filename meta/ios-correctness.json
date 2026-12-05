@@ -1,0 +1,1373 @@
+[
+  {
+    "platform": "ios",
+    "variant": "base",
+    "sha": "0317f91",
+    "runId": "ios-corr-base-1796385127559",
+    "ok": true,
+    "logHasOutside": false,
+    "errors": [],
+    "totalOutgoingBinds": 0,
+    "finalCount": 24,
+    "finalFirstKeys": [
+      "0",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "steps": [
+      {
+        "name": "corr_mount_60",
+        "itemCount": 60,
+        "bindCount": 16,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.0160420000000272,
+        "totalMs": 32.67629199999999,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 0,
+            "itemId": "[\"row\",\"0\"]",
+            "index": 0
+          },
+          {
+            "cellId": 1,
+            "itemId": "[\"row\",\"1\"]",
+            "index": 1
+          },
+          {
+            "cellId": 2,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 2
+          },
+          {
+            "cellId": 3,
+            "itemId": "[\"row\",\"3\"]",
+            "index": 3
+          },
+          {
+            "cellId": 4,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 4
+          },
+          {
+            "cellId": 5,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 5
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 6
+          },
+          {
+            "cellId": 7,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 7
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 8
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 9
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 10
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_1_3_nocomp",
+        "itemCount": 58,
+        "bindCount": 20,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.025749999999902684,
+        "totalMs": 6.355832999999961,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 0,
+            "itemId": "[\"row\",\"0\"]",
+            "index": 0
+          },
+          {
+            "cellId": 2,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 1
+          },
+          {
+            "cellId": 4,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 2
+          },
+          {
+            "cellId": 5,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 3
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 4
+          },
+          {
+            "cellId": 7,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 5
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 6
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 7
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 8
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 9
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 10
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_item_0",
+        "itemCount": 57,
+        "bindCount": 18,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.03199999999992542,
+        "totalMs": 5.616041999999879,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 2,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 0
+          },
+          {
+            "cellId": 4,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 1
+          },
+          {
+            "cellId": 5,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 2
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 3
+          },
+          {
+            "cellId": 7,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 4
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 5
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 6
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 7
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 8
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 9
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 10
+          },
+          {
+            "cellId": 14,
+            "itemId": "[\"row\",\"14\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_swap_edit",
+        "itemCount": 55,
+        "bindCount": 20,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.026708999999982552,
+        "totalMs": 7.43141700000001,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 7,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 0
+          },
+          {
+            "cellId": 5,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 1
+          },
+          {
+            "cellId": 2,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 2
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 3
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 4
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 5
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 7
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 8
+          },
+          {
+            "cellId": 14,
+            "itemId": "[\"row\",\"14\"]",
+            "index": 9
+          },
+          {
+            "cellId": 15,
+            "itemId": "[\"row\",\"15\"]",
+            "index": 10
+          },
+          {
+            "cellId": 16,
+            "itemId": "[\"row\",\"16\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_comp_anim_remove_visible",
+        "itemCount": 495,
+        "bindCount": 26,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.15158400000018446,
+        "totalMs": 20.508749999999964,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 3,
+            "itemId": "[\"row\",\"3\"]",
+            "index": 0
+          },
+          {
+            "cellId": 4,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 1
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 2
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 3
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 4
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 5
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 7
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 8
+          },
+          {
+            "cellId": 14,
+            "itemId": "[\"row\",\"14\"]",
+            "index": 9
+          },
+          {
+            "cellId": 15,
+            "itemId": "[\"row\",\"15\"]",
+            "index": 10
+          },
+          {
+            "cellId": 18,
+            "itemId": "[\"row\",\"16\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_comp_anim_clear",
+        "itemCount": 0,
+        "bindCount": 0,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.27891700000009223,
+        "totalMs": 463.9925420000004,
+        "errors": [],
+        "boundSample": []
+      },
+      {
+        "name": "corr_final_anim_remove_row_1",
+        "itemCount": 24,
+        "bindCount": 17,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.012208000000100583,
+        "totalMs": 3.5066670000005615,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 19,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 1
+          },
+          {
+            "cellId": 16,
+            "itemId": "[\"row\",\"3\"]",
+            "index": 2
+          },
+          {
+            "cellId": 18,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 3
+          },
+          {
+            "cellId": 15,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 4
+          },
+          {
+            "cellId": 14,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 5
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 7
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 8
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 9
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 10
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 11
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "platform": "ios",
+    "variant": "full",
+    "sha": "75144b0",
+    "runId": "ios-corr-full-1796385141691",
+    "ok": true,
+    "logHasOutside": false,
+    "errors": [],
+    "totalOutgoingBinds": 0,
+    "finalCount": 24,
+    "finalFirstKeys": [
+      "0",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "steps": [
+      {
+        "name": "corr_mount_60",
+        "itemCount": 60,
+        "bindCount": 16,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.002333000000021457,
+        "totalMs": 31.712875000000054,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 0,
+            "itemId": "3:row:0",
+            "index": 0
+          },
+          {
+            "cellId": 1,
+            "itemId": "3:row:1",
+            "index": 1
+          },
+          {
+            "cellId": 2,
+            "itemId": "3:row:2",
+            "index": 2
+          },
+          {
+            "cellId": 3,
+            "itemId": "3:row:3",
+            "index": 3
+          },
+          {
+            "cellId": 4,
+            "itemId": "3:row:4",
+            "index": 4
+          },
+          {
+            "cellId": 5,
+            "itemId": "3:row:5",
+            "index": 5
+          },
+          {
+            "cellId": 6,
+            "itemId": "3:row:6",
+            "index": 6
+          },
+          {
+            "cellId": 7,
+            "itemId": "3:row:7",
+            "index": 7
+          },
+          {
+            "cellId": 8,
+            "itemId": "3:row:8",
+            "index": 8
+          },
+          {
+            "cellId": 9,
+            "itemId": "3:row:9",
+            "index": 9
+          },
+          {
+            "cellId": 10,
+            "itemId": "3:row:10",
+            "index": 10
+          },
+          {
+            "cellId": 11,
+            "itemId": "3:row:11",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_1_3_nocomp",
+        "itemCount": 58,
+        "bindCount": 20,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.02941699999996672,
+        "totalMs": 25.633332999999993,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 0,
+            "itemId": "3:row:0",
+            "index": 0
+          },
+          {
+            "cellId": 2,
+            "itemId": "3:row:2",
+            "index": 1
+          },
+          {
+            "cellId": 4,
+            "itemId": "3:row:4",
+            "index": 2
+          },
+          {
+            "cellId": 5,
+            "itemId": "3:row:5",
+            "index": 3
+          },
+          {
+            "cellId": 6,
+            "itemId": "3:row:6",
+            "index": 4
+          },
+          {
+            "cellId": 7,
+            "itemId": "3:row:7",
+            "index": 5
+          },
+          {
+            "cellId": 8,
+            "itemId": "3:row:8",
+            "index": 6
+          },
+          {
+            "cellId": 9,
+            "itemId": "3:row:9",
+            "index": 7
+          },
+          {
+            "cellId": 10,
+            "itemId": "3:row:10",
+            "index": 8
+          },
+          {
+            "cellId": 11,
+            "itemId": "3:row:11",
+            "index": 9
+          },
+          {
+            "cellId": 12,
+            "itemId": "3:row:12",
+            "index": 10
+          },
+          {
+            "cellId": 13,
+            "itemId": "3:row:13",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_item_0",
+        "itemCount": 57,
+        "bindCount": 18,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.04525000000012369,
+        "totalMs": 19.356750000000147,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 2,
+            "itemId": "3:row:2",
+            "index": 0
+          },
+          {
+            "cellId": 4,
+            "itemId": "3:row:4",
+            "index": 1
+          },
+          {
+            "cellId": 5,
+            "itemId": "3:row:5",
+            "index": 2
+          },
+          {
+            "cellId": 6,
+            "itemId": "3:row:6",
+            "index": 3
+          },
+          {
+            "cellId": 7,
+            "itemId": "3:row:7",
+            "index": 4
+          },
+          {
+            "cellId": 8,
+            "itemId": "3:row:8",
+            "index": 5
+          },
+          {
+            "cellId": 9,
+            "itemId": "3:row:9",
+            "index": 6
+          },
+          {
+            "cellId": 10,
+            "itemId": "3:row:10",
+            "index": 7
+          },
+          {
+            "cellId": 11,
+            "itemId": "3:row:11",
+            "index": 8
+          },
+          {
+            "cellId": 12,
+            "itemId": "3:row:12",
+            "index": 9
+          },
+          {
+            "cellId": 13,
+            "itemId": "3:row:13",
+            "index": 10
+          },
+          {
+            "cellId": 14,
+            "itemId": "3:row:14",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_swap_edit",
+        "itemCount": 55,
+        "bindCount": 20,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.014290999999957421,
+        "totalMs": 4.396915999999692,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 7,
+            "itemId": "3:row:7",
+            "index": 0
+          },
+          {
+            "cellId": 5,
+            "itemId": "3:row:5",
+            "index": 1
+          },
+          {
+            "cellId": 2,
+            "itemId": "3:row:2",
+            "index": 2
+          },
+          {
+            "cellId": 8,
+            "itemId": "3:row:8",
+            "index": 3
+          },
+          {
+            "cellId": 9,
+            "itemId": "3:row:9",
+            "index": 4
+          },
+          {
+            "cellId": 10,
+            "itemId": "3:row:10",
+            "index": 5
+          },
+          {
+            "cellId": 11,
+            "itemId": "3:row:11",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "3:row:12",
+            "index": 7
+          },
+          {
+            "cellId": 13,
+            "itemId": "3:row:13",
+            "index": 8
+          },
+          {
+            "cellId": 14,
+            "itemId": "3:row:14",
+            "index": 9
+          },
+          {
+            "cellId": 15,
+            "itemId": "3:row:15",
+            "index": 10
+          },
+          {
+            "cellId": 16,
+            "itemId": "3:row:16",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_comp_anim_remove_visible",
+        "itemCount": 495,
+        "bindCount": 26,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.024625000000014552,
+        "totalMs": 9.257708000000093,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 3,
+            "itemId": "3:row:3",
+            "index": 0
+          },
+          {
+            "cellId": 4,
+            "itemId": "3:row:4",
+            "index": 1
+          },
+          {
+            "cellId": 6,
+            "itemId": "3:row:6",
+            "index": 2
+          },
+          {
+            "cellId": 8,
+            "itemId": "3:row:8",
+            "index": 3
+          },
+          {
+            "cellId": 9,
+            "itemId": "3:row:9",
+            "index": 4
+          },
+          {
+            "cellId": 10,
+            "itemId": "3:row:10",
+            "index": 5
+          },
+          {
+            "cellId": 11,
+            "itemId": "3:row:11",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "3:row:12",
+            "index": 7
+          },
+          {
+            "cellId": 13,
+            "itemId": "3:row:13",
+            "index": 8
+          },
+          {
+            "cellId": 14,
+            "itemId": "3:row:14",
+            "index": 9
+          },
+          {
+            "cellId": 15,
+            "itemId": "3:row:15",
+            "index": 10
+          },
+          {
+            "cellId": 18,
+            "itemId": "3:row:16",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_comp_anim_clear",
+        "itemCount": 0,
+        "bindCount": 0,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.017625000000407454,
+        "totalMs": 460.3640830000004,
+        "errors": [],
+        "boundSample": []
+      },
+      {
+        "name": "corr_final_anim_remove_row_1",
+        "itemCount": 24,
+        "bindCount": 17,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.018999999999323336,
+        "totalMs": 4.521291999999448,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 19,
+            "itemId": "3:row:2",
+            "index": 1
+          },
+          {
+            "cellId": 16,
+            "itemId": "3:row:3",
+            "index": 2
+          },
+          {
+            "cellId": 18,
+            "itemId": "3:row:4",
+            "index": 3
+          },
+          {
+            "cellId": 15,
+            "itemId": "3:row:5",
+            "index": 4
+          },
+          {
+            "cellId": 14,
+            "itemId": "3:row:6",
+            "index": 5
+          },
+          {
+            "cellId": 13,
+            "itemId": "3:row:7",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "3:row:8",
+            "index": 7
+          },
+          {
+            "cellId": 11,
+            "itemId": "3:row:9",
+            "index": 8
+          },
+          {
+            "cellId": 10,
+            "itemId": "3:row:10",
+            "index": 9
+          },
+          {
+            "cellId": 9,
+            "itemId": "3:row:11",
+            "index": 10
+          },
+          {
+            "cellId": 8,
+            "itemId": "3:row:12",
+            "index": 11
+          },
+          {
+            "cellId": 6,
+            "itemId": "3:row:13",
+            "index": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "platform": "ios",
+    "variant": "small",
+    "sha": "2c0c2cf",
+    "runId": "ios-corr-small-1796385156451",
+    "ok": true,
+    "logHasOutside": false,
+    "errors": [],
+    "totalOutgoingBinds": 0,
+    "finalCount": 24,
+    "finalFirstKeys": [
+      "0",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "steps": [
+      {
+        "name": "corr_mount_60",
+        "itemCount": 60,
+        "bindCount": 16,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.0072920000000067375,
+        "totalMs": 40.677250000000015,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 0,
+            "itemId": "[\"row\",\"0\"]",
+            "index": 0
+          },
+          {
+            "cellId": 1,
+            "itemId": "[\"row\",\"1\"]",
+            "index": 1
+          },
+          {
+            "cellId": 2,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 2
+          },
+          {
+            "cellId": 3,
+            "itemId": "[\"row\",\"3\"]",
+            "index": 3
+          },
+          {
+            "cellId": 4,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 4
+          },
+          {
+            "cellId": 5,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 5
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 6
+          },
+          {
+            "cellId": 7,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 7
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 8
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 9
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 10
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_1_3_nocomp",
+        "itemCount": 58,
+        "bindCount": 20,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.007124999999973625,
+        "totalMs": 6.590458000000012,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 0,
+            "itemId": "[\"row\",\"0\"]",
+            "index": 0
+          },
+          {
+            "cellId": 2,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 1
+          },
+          {
+            "cellId": 4,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 2
+          },
+          {
+            "cellId": 5,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 3
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 4
+          },
+          {
+            "cellId": 7,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 5
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 6
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 7
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 8
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 9
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 10
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_item_0",
+        "itemCount": 57,
+        "bindCount": 18,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.020500000000083674,
+        "totalMs": 11.542916999999989,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 2,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 0
+          },
+          {
+            "cellId": 4,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 1
+          },
+          {
+            "cellId": 5,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 2
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 3
+          },
+          {
+            "cellId": 7,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 4
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 5
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 6
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 7
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 8
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 9
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 10
+          },
+          {
+            "cellId": 14,
+            "itemId": "[\"row\",\"14\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_anim_remove_swap_edit",
+        "itemCount": 55,
+        "bindCount": 20,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.01383399999986068,
+        "totalMs": 6.324333999999908,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 7,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 0
+          },
+          {
+            "cellId": 5,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 1
+          },
+          {
+            "cellId": 2,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 2
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 3
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 4
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 5
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 7
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 8
+          },
+          {
+            "cellId": 14,
+            "itemId": "[\"row\",\"14\"]",
+            "index": 9
+          },
+          {
+            "cellId": 15,
+            "itemId": "[\"row\",\"15\"]",
+            "index": 10
+          },
+          {
+            "cellId": 16,
+            "itemId": "[\"row\",\"16\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_comp_anim_remove_visible",
+        "itemCount": 495,
+        "bindCount": 26,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.010249999999814463,
+        "totalMs": 14.287624999999935,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 3,
+            "itemId": "[\"row\",\"3\"]",
+            "index": 0
+          },
+          {
+            "cellId": 4,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 1
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 2
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 3
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 4
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 5
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 7
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 8
+          },
+          {
+            "cellId": 14,
+            "itemId": "[\"row\",\"14\"]",
+            "index": 9
+          },
+          {
+            "cellId": 15,
+            "itemId": "[\"row\",\"15\"]",
+            "index": 10
+          },
+          {
+            "cellId": 18,
+            "itemId": "[\"row\",\"16\"]",
+            "index": 11
+          }
+        ]
+      },
+      {
+        "name": "corr_comp_anim_clear",
+        "itemCount": 0,
+        "bindCount": 0,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.06120899999996254,
+        "totalMs": 451.2199169999999,
+        "errors": [],
+        "boundSample": []
+      },
+      {
+        "name": "corr_final_anim_remove_row_1",
+        "itemCount": 24,
+        "bindCount": 17,
+        "outgoingBindCount": 0,
+        "onAppliedMs": 0.006457999999838648,
+        "totalMs": 3.6336660000001757,
+        "errors": [],
+        "boundSample": [
+          {
+            "cellId": 19,
+            "itemId": "[\"row\",\"2\"]",
+            "index": 1
+          },
+          {
+            "cellId": 16,
+            "itemId": "[\"row\",\"3\"]",
+            "index": 2
+          },
+          {
+            "cellId": 18,
+            "itemId": "[\"row\",\"4\"]",
+            "index": 3
+          },
+          {
+            "cellId": 15,
+            "itemId": "[\"row\",\"5\"]",
+            "index": 4
+          },
+          {
+            "cellId": 14,
+            "itemId": "[\"row\",\"6\"]",
+            "index": 5
+          },
+          {
+            "cellId": 13,
+            "itemId": "[\"row\",\"7\"]",
+            "index": 6
+          },
+          {
+            "cellId": 12,
+            "itemId": "[\"row\",\"8\"]",
+            "index": 7
+          },
+          {
+            "cellId": 11,
+            "itemId": "[\"row\",\"9\"]",
+            "index": 8
+          },
+          {
+            "cellId": 10,
+            "itemId": "[\"row\",\"10\"]",
+            "index": 9
+          },
+          {
+            "cellId": 9,
+            "itemId": "[\"row\",\"11\"]",
+            "index": 10
+          },
+          {
+            "cellId": 8,
+            "itemId": "[\"row\",\"12\"]",
+            "index": 11
+          },
+          {
+            "cellId": 6,
+            "itemId": "[\"row\",\"13\"]",
+            "index": 12
+          }
+        ]
+      }
+    ]
+  }
+]
